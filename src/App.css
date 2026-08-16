@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.game {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  border-left: 1px solid #eee;
+  border-right: 1px solid #eee;
+}
+
+.game h2 {
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+  font-weight: normal;
+  margin: 30px 0 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 92px);
+  justify-content: space-around;
+  row-gap: 16px;
+  padding: 0 70px 16px;
+}
+
+.card {
+  width: 92px;
+  height: 92px;
+
+  border: 1px solid #555;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 16px;
+  color: #777;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+.card:hover {
+  border: 2px solid #4a4aff;
+  box-shadow: 5px 5px 0px #d3d3d3;
+}
+
+.card.visible {
+  background-color: white;
+}
+
+.card.matched {
+  border: 2px solid #555;
+}
+.card.matched:hover {
+  border: 2px solid #555;
+  box-shadow: none;
+}
+
+.status {
+  border-top: 1px solid #ddd;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  
+  padding: 20px 65px;
+
+  color: #777;
+  font-size: 16px;
+}
+
+.status div {
+  text-align: left;
+}
+
+.reset-button {
+  margin-left: 20px;
+
+  padding: 5px 12px;
+
+  background-color: white;
+  color: #555;
+
+  border: 1px solid #555;
+  border-radius: 4px;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background-color: #f5f5f5;
+  border: 2px solid #304ffe;
+}
+
+.reset-button:active {
+  transform: translateY(1px);
+}
